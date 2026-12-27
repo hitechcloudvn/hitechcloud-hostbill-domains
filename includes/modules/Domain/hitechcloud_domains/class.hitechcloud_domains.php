@@ -26,7 +26,7 @@ class hitechcloud_domains extends DomainModule
 {
     public const CORE_MISSING = 'HiTechCloud core plugin is not installed: install hitechcloud-hostbill-core into includes/modules/Other/hitechcloud_reseller first.';
 
-    protected $version = '0.1.0';
+    protected $version = '0.1.1';
 
     protected $modname = 'HiTechCloud Domains';
 
