@@ -119,4 +119,12 @@ final class DomainModuleTest extends TestCase
         self::assertSame('300000.00', $prices['VND']['.com'][1]['register']);
         self::assertSame('480000.00', $prices['VND']['.vn'][1]['renew']);
     }
+
+    public function testRegistrarLockReadsUserApiRegistrarLockKey(): void
+    {
+        // Real User API shape of GET /domain/@id/reglock (userapi domain_reglock).
+        Links::save(Links::DOMAIN, 31, 'ote', ['remote_id' => 700000031]);
+        $this->api->on('GET /domain/700000031/reglock', ['success' => true, 'registrar_lock' => '1']);
+        self::assertTrue($this->module()->getRegistrarLock());
+    }
 }
