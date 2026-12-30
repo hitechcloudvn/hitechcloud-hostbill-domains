@@ -1,10 +1,18 @@
-# HiTechCloud tên miền cho HostBill
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Tên miền cho HostBill: Module tên miền HostBill cho .vn và tên quốc tế, trả bằng số dư của bạn"></p>
 
-[English](README.md)
+# HiTechCloud Tên miền cho HostBill
 
-Module Domain HostBill `hitechcloud_domains`: đăng ký, chuyển về và quản lý tên miền qua User API
-công khai của my.hitechcloud.vn. Cần plugin lõi
-[hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core).
+[English](README.md) · **Tiếng Việt**
+
+Module Domain HostBill `hitechcloud_domains` dành cho đại lý HiTechCloud. Module đăng ký, chuyển về, gia hạn và quản lý tên miền qua User API công khai của [my.hitechcloud.vn](https://my.hitechcloud.vn). Cần plugin lõi [hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core) từ bản 0.1.1.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-hostbill-domains-vi.pptx), [PDF](docs/presentation/hitechcloud-hostbill-domains-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module Domain làm được gì: Đăng ký; Chuyển về; Nameserver và bản ghi DNS; Khoá, EPP, ẩn thông tin; Tra cứu trung thực; Giá vốn TLD"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="HostBill gọi Register → Liên hệ chủ thể → Đặt đơn và trả tiền → Chờ rồi đồng bộ"></p>
 
 ## Ánh xạ hàm
 
@@ -42,3 +50,7 @@ rồi chạy `core/includes/modules/Other/hitechcloud_reseller/vendor/bin/phpuni
 ## Giấy phép
 
 MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
