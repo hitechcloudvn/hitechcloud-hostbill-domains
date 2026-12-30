@@ -1,10 +1,18 @@
-# HiTechCloud domains for HostBill
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Domain Registrar for HostBill: HostBill domain module for .vn and international names, paid from your credit"></p>
 
-[Tiếng Việt](README.vi.md)
+# HiTechCloud Domain Registrar for HostBill
 
-HostBill Domain module `hitechcloud_domains`: register, transfer and manage domains through the
-public User API of my.hitechcloud.vn. Needs the core plugin
-[hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core).
+**English** · [Tiếng Việt](README.vi.md)
+
+HostBill Domain module `hitechcloud_domains` for HiTechCloud resellers. It registers, transfers, renews and manages domains through the public User API of [my.hitechcloud.vn](https://my.hitechcloud.vn). It needs the core plugin [hitechcloud-hostbill-core](https://github.com/hitechcloudvn/hitechcloud-hostbill-core) 0.1.1 or newer.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-hostbill-domains-en.pptx), [PDF](docs/presentation/hitechcloud-hostbill-domains-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the Domain module does: Registration; Transfer; Nameservers and DNS records; Lock, EPP, ID protection; Honest lookup; TLD cost prices"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Register called → Registrant contact → Order and payment → Pending, then synced"></p>
 
 ## Function mapping
 
@@ -42,3 +50,7 @@ then `core/includes/modules/Other/hitechcloud_reseller/vendor/bin/phpunit`.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
